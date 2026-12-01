@@ -1,7 +1,7 @@
 app-id: org.gtkhash.gtkhash
-runtime: org.freedesktop.Platform
-runtime-version: '26.08'
-sdk: org.freedesktop.Sdk
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
 command: gtkhash
 
 finish-args:
@@ -11,19 +11,15 @@ finish-args:
   # Wayland access
   - --socket=wayland
   # Allow opening files from cmdline, drag-and-drop, file chooser
-  - --filesystem=host
+  - --filesystem=host:ro
 
 modules:
   - name: gtkhash
     sources:
       - type: archive
-        url: https://github.com/gtkhash/gtkhash/releases/download/v1.5/gtkhash-1.5.tar.xz
-        sha256: 7102a192eca3e82ed67a8252a6850440e50c1dbea7c6364bda154ec80f8ff005
+        url: https://github.com/gtkhash/gtkhash/releases/download/v2.0/gtkhash-2.0.tar.xz
+        sha256: 246cef4353cca7190d0ba84ac858bc2ff865d3a5b4988c26c3d257a8e0f9b3c4
     buildsystem: meson
     config-opts:
-      - -Dgcrypt=true
       - -Dblake2=false
-      - -Dnative-file-chooser=false # https://github.com/flatpak/xdg-desktop-portal/issues/463
-    post-install:
-      # meson should probably be doing this
-      - glib-compile-schemas --strict /app/share/glib-2.0/schemas
+      - -Dblake3=false
