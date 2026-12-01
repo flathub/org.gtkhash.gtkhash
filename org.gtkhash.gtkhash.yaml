@@ -19,6 +19,8 @@ modules:
       - type: archive
         url: https://github.com/gtkhash/gtkhash/releases/download/v2.0/gtkhash-2.0.tar.xz
         sha256: 246cef4353cca7190d0ba84ac858bc2ff865d3a5b4988c26c3d257a8e0f9b3c4
+      - type: patch
+        path: developer-id-missing.patch
     buildsystem: meson
     config-opts:
       - -Dblake2=false
