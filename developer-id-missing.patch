@@ -1,0 +1,13 @@
+--- a/data/metainfo/org.gtkhash.gtkhash.metainfo.xml.in.in
++++ b/data/metainfo/org.gtkhash.gtkhash.metainfo.xml.in.in
+@@ -9,7 +9,9 @@
+     <p>GtkHash is a desktop utility for computing and verifying file checksums.</p>
+     <p>Most well-known hash functions are supported, including MD5, SHA1, SHA256, SHA512, SHA3 and BLAKE2.</p>
+   </description>
+-  <developer_name translate="no">Tristan Heaven</developer_name>
++  <developer id="org.gtkhash">
++    <name>Tristan Heaven</name>
++  </developer>
+   <supports>
+     <control>keyboard</control>
+     <control>pointing</control>
