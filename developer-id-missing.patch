@@ -8,6 +8,6 @@
 +  <developer id="org.gtkhash">
 +    <name>Tristan Heaven</name>
 +  </developer>
-   <supports>
-     <control>keyboard</control>
-     <control>pointing</control>
+   <requires>
+     <display_length compare="ge">720</display_length>
+   </requires>
