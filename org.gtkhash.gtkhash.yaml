@@ -19,6 +19,11 @@ modules:
       - type: archive
         url: https://github.com/gtkhash/gtkhash/releases/download/v2.1/gtkhash-2.1.tar.xz
         sha256: 0006b9b5fb93b711c07d189a1e18fecb248e3c78d76aae3b09aa489cd346eff1
+        x-checker-data:
+          type: github
+          repo: gtkhash/gtkhash
+          tag-pattern: '^v([0-9.]+)$'
+          asset-name: 'gtkhash-${version}.tar.xz'
       - type: patch
         path: developer-id-missing.patch
     buildsystem: meson
