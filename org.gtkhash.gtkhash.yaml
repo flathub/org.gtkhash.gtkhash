@@ -17,8 +17,8 @@ modules:
   - name: gtkhash
     sources:
       - type: archive
-        url: https://github.com/gtkhash/gtkhash/releases/download/v2.0/gtkhash-2.0.tar.xz
-        sha256: 246cef4353cca7190d0ba84ac858bc2ff865d3a5b4988c26c3d257a8e0f9b3c4
+        url: https://github.com/gtkhash/gtkhash/releases/download/v2.1/gtkhash-2.1.tar.xz
+        sha256: 0006b9b5fb93b711c07d189a1e18fecb248e3c78d76aae3b09aa489cd346eff1
       - type: patch
         path: developer-id-missing.patch
     buildsystem: meson
